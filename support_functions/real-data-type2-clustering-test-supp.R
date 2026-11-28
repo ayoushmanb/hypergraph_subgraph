@@ -73,7 +73,7 @@ get.val2 <- function(n, m, hyp_set, sub.rep, s.m, apx_itr_sub){
     sub.hyp_set <- sapply(samp.hyp, function(list_i) hyp_set[[list_i]])
     sub.clus <-  color_clus_coeff_2(sub.hyp_set, s.m, n, apx_itr_sub)
     return(sub.clus)
-  }, mc.cores = n.core, mc.style = "ETA", mc.set.seed = F)
+  }, mc.cores = n.core, mc.style = "ETA", mc.set.seed = T)
   return(unlist(sub.clus.ct))
 }
 

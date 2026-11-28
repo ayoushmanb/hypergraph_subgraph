@@ -106,7 +106,8 @@ mvals <- c(m1, m2, m3, m4)
 bvals <- c(s.m1, s.m2, s.m3, s.m4)
 
 # Full-data Type-II clustering coefficients
-# fulls <- c(0.2872, 0.1683, 0.3588, 0.0430)
+fulls <- c(JCGS = 0.2872, JASA = 0.1683,
+           EMI = 0.3588, Movie = 0.0430)
 
 # Subsample clustering coefficients
 subsamples <- list(

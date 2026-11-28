@@ -1,4 +1,5 @@
 source('./support_functions/real-data-type2-clustering-test-supp.R')
+source('./support_functions/summary-stat-supp.R')
 
 # Load the data set ============================================================
 
@@ -108,6 +109,18 @@ datasets <- c("JCGS", "JASA", "EMI", "Movie")
 mvals <- c(m1, m2, m3, m4)
 
 bvals <- c(s.m1, s.m2, s.m3, s.m4)
+
+if (period_text == "2015_2020") {
+  fulls <- c(JCGS = 0.24841772, JASA = 0.15970581, EMI = 0.38372838, Movie = 0.07977155)
+} else if (period_text == "2021_2024") {
+  fulls <- c(JCGS = 0.20935101, JASA = 0.22723997, EMI = 0.44458926, Movie = 0.07536469)
+} else {
+  fulls <- c(JCGS = type2_clustering_coefficient(hyp_edge_list1, choose(no_hypedge(hyp_edge_list1),2)), 
+              JASA = type2_clustering_coefficient(hyp_edge_list2, choose(no_hypedge(hyp_edge_list2),2)),
+              EMI = type2_clustering_coefficient(hyp_edge_list3, choose(no_hypedge(hyp_edge_list3),2)), 
+              Movie = type2_clustering_coefficient(hyp_edge_list4, choose(no_hypedge(hyp_edge_list4),2)))
+  
+}
 
 # Subsample clustering coefficients =============================================
 

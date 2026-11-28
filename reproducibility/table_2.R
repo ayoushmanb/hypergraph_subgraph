@@ -49,8 +49,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 
@@ -87,8 +88,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 
@@ -125,8 +127,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 
@@ -164,8 +167,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 
@@ -202,8 +206,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 
@@ -239,8 +244,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 
@@ -277,8 +283,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 
@@ -315,8 +322,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 
@@ -373,8 +381,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 
@@ -411,8 +420,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 
@@ -449,8 +459,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 
@@ -488,8 +499,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 
@@ -526,8 +538,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 
@@ -563,8 +576,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 
@@ -601,8 +615,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 
@@ -639,8 +654,9 @@ type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
-                     m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
+                                 m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_type2_twostar_exp",exponent, 

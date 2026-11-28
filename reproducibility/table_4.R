@@ -22,15 +22,13 @@ alpha <- 0.025
 n.core <- 10 # number of cores to use
 
 # Column 1 Type 2 Two-stars ====================================================
-fulls <- c(JCGS = 0.0139, JASA = 0.0291,
-                    EMI = 2.5751, Movie = 0.4451)
+
 set.seed(1234)
 source("./real_data/individual_ci/hypergraph_testing/real-data-twostar2-test.R")
 print(ci_table) 
 
 # Column 2 Type 2 clustering coeff =============================================
-fulls <- c(JCGS = 0.2872, JASA = 0.1683,
-                    EMI = 0.3588, Movie = 0.0430)
+
 set.seed(1234)
 source("./real_data/individual_ci/hypergraph_testing/real-data-type2-clustering-test.R")
 print(ci_table) 

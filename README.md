@@ -1,30 +1,37 @@
+---
+
+editor_options: 
+  markdown: 
+    wrap: 72
+---
+
 # Statistical Inference for Subgraph Frequencies of Exchangeable Hyperedge Models
 
 ## Overview
 
-In statistical network analysis, models for binary adjacency matrices satisfying vertex exchangeability are commonly used. However, such models may fail to capture key features of the data-generating process when interactions, rather than nodes, are fundamental units. We study statistical inference for subgraph counts under an exchangeable hyperedge model.  We introduce several classes of subgraph statistics for hypergraphs and develop inferential tools for subgraph frequencies that account for edge multiplicity. We show that a subclass of these subgraph statistics is robust to the deletion of low-degree nodes, enabling inference in settings where low-degree nodes are more likely to be missing. We also examine a more traditional notion of subgraph frequency that ignores multiplicity, showing that while inference based on limiting distributions is feasible in some cases, a non-degenerate limiting distribution may not exist in others. Empirically, we assess our methods through simulations and newly collected real-world hypergraph data on academic and movie collaborations, where our inferential tools outperform traditional approaches based on binary adjacency matrices.
+In statistical network analysis, models for binary adjacency matrices satisfying vertex exchangeability are commonly used. However, such models may fail to capture key features of the data-generating process when interactions, rather than nodes, are fundamental units. We study statistical inference for subgraph counts under an exchangeable hyperedge model. We introduce several classes of subgraph statistics for hypergraphs and develop inferential tools for subgraph frequencies that account for edge multiplicity. We show that a subclass of these subgraph statistics is robust to the deletion of low-degree nodes, enabling inference in settings where low-degree nodes are more likely to be missing. We also examine a more traditional notion of subgraph frequency that ignores multiplicity, showing that while inference based on limiting distributions is feasible in some cases, a non-degenerate limiting distribution may not exist in others. Empirically, we assess our methods through simulations and newly collected real-world hypergraph data on academic and movie collaborations, where our inferential tools outperform traditional approaches based on binary adjacency matrices.
 
 ## Main Article
 
-The full article is available at https://arxiv.org/abs/2508.13258.
+The full article is available at <https://arxiv.org/abs/2508.13258>.
 
 ## Repository Structure
 
-```
+```         
 hypergraph_subgraph/
 │
 ├── figures/                   # All figures for the paper
 │
 ├── real_data/
 │ ├── data_collection/         # Real-world hypergraph datasets (.RData)
-│ ├── individual-ci/           # Analysis on the data 2015-2024
+│ ├── individual_ci/           # Analysis on the data 2015-2024
 │ │   ├── hypergraph_testing/      
 │ │   └── sparse_graphon_testing/  
 │ └── period_analysis/         # Analysis on the data 2015-2020 and 2021-2024
 │     ├── hypergraph_testing/      
 │     └── sparse_graphon_testing/  
 │
-├── reproducibity/              # All reproducible figures and tables
+├── reproducibility/           # All reproducible figures and tables
 │
 ├── simulation/                # Simulation experiments
 │ └── additional_simulation/   # For degree filtering
@@ -34,34 +41,50 @@ hypergraph_subgraph/
 └── README.md                  # This file
 ```
 
-
 ## Requirements
 
 The code is written in **R** and requires the following packages:
 
-```r
+``` r
 install.packages(c(
   "igraph",
   "rje",
   "ggplot2",
-  "pbmclapply",
+  "pbmcapply",
   "RSpectra",
-  "tidyr"
+  "tidyr",
+  "scales"
 ))
 ```
 
 ## Reproducing the Results
 
-1. Clone the repository:
+Clone the repository:
 
-```bash
+``` bash
 git clone https://github.com/ayoushmanb/hypergraph_subgraph.git
 cd hypergraph_subgraph
 ```
 
-## Run simulations:
+## Working directory
 
-```r
+All R scripts should be executed from the root directory of the repository (`hypergraph_subgraph/`).
+
+Alternatively, open `hypergraph_subgraph.Rproj` in RStudio to automatically set the working directory.
+
+## Computational requirements
+
+The simulation and real-data analyses use parallel computing through the `pbmcapply` package.
+
+Multicore execution is supported on Linux and macOS. Windows users should set the number of cores to 1 in all relevant scripts.
+
+The default number of cores is 10. Users may adjust this parameter depending on their available computational resources.
+
+Some simulations and real-data analyses are computationally intensive.
+
+## Run simulations
+
+``` r
 source("./reproducibility/table_2.R")
 source("./reproducibility/table_3.R")
 
@@ -71,25 +94,34 @@ source("./reproducibility/figure_S3.R")
 source("./reproducibility/figure_S4.R")
 ```
 
-## Run real data analysis:
+The scripts for Tables 2 and 3 should be executed before those for Figures S1 and S2, respectively, as the latter use the simulation results generated by the former. The scripts for Figures S3 and S4 can be executed independently.
 
-```r
+## Run real data analysis
+
+``` r
 source("./reproducibility/table_4.R")
 source("./reproducibility/table_S1.R")
 source("./reproducibility/table_S2.R")
 ```
 
+## Output files
+
+Running the reproducibility scripts will automatically create an `output/` directory in the root directory of the repository. All generated numerical results, intermediate `.RData` files, and figures in PDF format will be saved in the corresponding subdirectories within `output/`.
+
+Users do not need to create these directories manually. The empirical coverage probabilities for Tables 2 and 3 will also be printed in the R console.
+
 ## Data
 
 The real_data/data_collection/ folder contains preprocessed .RData files for:
 
-  - EMI, JASA, JCGS, and Movie collaboration datasets
-  - Each dataset has *_train.RData, *_test.RData, and *_all.RData versions.
+- EMI, JASA, JCGS, and Movie collaboration datasets
+- Each dataset has \*\_train.RData, \*\_test.RData, and \*\_all.RData versions.
 
 ## Citation
+
 If you use this code or data, please cite:
 
-```mathematica
+``` mathematica
 @article{bhattacharya2025statistical,
   title={{Statistical Inference for Subgraph Frequencies of Exchangeable Hyperedge Models}},
   author={Bhattacharya, Ayoushman and Chakraborty, Nilanjan and Lunde, Robert},

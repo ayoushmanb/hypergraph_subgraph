@@ -24,13 +24,11 @@ n.core <- 10 # number of cores to use
 # Column 1 Type 2 Two-stars ====================================================
 
 period_text <- "2015_2020"
-fulls <- c(JCGS = 0.01009613, JASA = 0.033310831, EMI = 1.37038, Movie = 0.68800781)
 set.seed(1234)
 source("./real_data/period_analysis/hypergraph_testing/real-data-twostar2-test_5.R")
 print(ci_table)
 
 period_text <- "2021_2024"
-fulls <- c(JCGS = 0.004469454, JASA = 0.05165921, EMI = 2.71800128, Movie = 0.33802998)
 set.seed(1234)
 source("./real_data/period_analysis/hypergraph_testing/real-data-twostar2-test_5.R")
 print(ci_table)
@@ -38,13 +36,11 @@ print(ci_table)
 # Column 2 Type 2 clustering coeff =============================================
 
 period_text <- "2015_2020"
-fulls <- c(JCGS = 0.24841772, JASA = 0.15970581, EMI = 0.38372838, Movie = 0.07977155)
 set.seed(1234)
 source("./real_data/period_analysis/hypergraph_testing/real-data-type2-clustering-test_5.R")
 print(ci_table)
 
 period_text <- "2021_2024"
-fulls <- c(JCGS = 0.20935101, JASA = 0.22723997, EMI = 0.44458926, Movie = 0.07536469)
 set.seed(1234)
 source("./real_data/period_analysis/hypergraph_testing/real-data-type2-clustering-test_5.R")
 print(ci_table)

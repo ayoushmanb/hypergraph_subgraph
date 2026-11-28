@@ -49,8 +49,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 
@@ -87,8 +89,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 
@@ -125,8 +129,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 
@@ -163,8 +169,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 
@@ -201,8 +209,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 
@@ -239,8 +249,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 
@@ -277,8 +289,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 
@@ -315,8 +329,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 
@@ -353,8 +369,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 
@@ -391,8 +409,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 
@@ -429,8 +449,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 
@@ -467,8 +489,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 
@@ -505,8 +529,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 
@@ -543,8 +569,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 
@@ -581,8 +609,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 
@@ -619,8 +649,10 @@ colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
 }, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
 
-colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
-                     m, s.m, sub.MC.rep, alpha = 0.05)
+coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
+                                 m, s.m, sub.MC.rep, alpha = 0.05)
+
+print(coverage)
 
 dir.create("./output/simulation", recursive = T)
 save.image(paste0("./output/simulation/sim_colorless_triangle_exp",exponent, 

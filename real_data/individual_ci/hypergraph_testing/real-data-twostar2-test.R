@@ -110,7 +110,8 @@ mvals <- c(m1, m2, m3, m4)
 bvals <- c(s.m1, s.m2, s.m3, s.m4)
 
 # Full-data Type-II two-star densities
-# fulls <- c(0.0140, 0.0290, 2.5751, 0.4451)
+fulls <- c(JCGS = 0.0139, JASA = 0.0291,
+           EMI = 2.5751, Movie = 0.4451)
 
 # Normalize subsample counts to obtain two-star densities
 subsamples <- list(

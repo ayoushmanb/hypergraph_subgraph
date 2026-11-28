@@ -89,7 +89,7 @@ color_twostar_count_2 <- function(hyp.set, m, n, apx_itr, filter_id){
 # apx_itr = approximate number of iteration for incomplete U-stat 
 # d = degree filtering, default : d = 1 (no filtering)
 
-get.val1 <-  function(n,m, n.prob,exponent, apx_itr, d = 1){
+get.val1 <-  function(n,m, n.prob,exponent, apx_itr, d_values = 1){
   hyp.set <- data.gen(n,m,n.prob,exponent)
   
   Inc_mat <- matrix(0, ncol = n, nrow = m)
