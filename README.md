@@ -1,10 +1,3 @@
----
-
-editor_options: 
-  markdown: 
-    wrap: 72
----
-
 # Statistical Inference for Subgraph Frequencies of Exchangeable Hyperedge Models
 
 ## Overview
