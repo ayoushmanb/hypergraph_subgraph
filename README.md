@@ -17,8 +17,14 @@ hypergraph_subgraph/
 │
 ├── real_data/
 │ ├── data_collection/         # Real-world hypergraph datasets (.RData)
-│ ├── hypergraph_testing/      # Tests based on hypergraph framework
-│ └── sparse_graphon_testing/  # Tests based on sparse graphon models
+│ ├── individual-ci/           # Analysis on the data 2015-2024
+│ │   ├── hypergraph_testing/      
+│ │   └── sparse_graphon_testing/  
+│ └── period_analysis/         # Analysis on the data 2015-2020 and 2021-2024
+│     ├── hypergraph_testing/      
+│     └── sparse_graphon_testing/  
+│
+├── reproducibity/              # All reproducible figures and tables
 │
 ├── simulation/                # Simulation experiments
 │ └── additional_simulation/   # For degree filtering
@@ -56,21 +62,21 @@ cd hypergraph_subgraph
 ## Run simulations:
 
 ```r
-source("simulation/sim-colorless-triangles-run.R")
-source("simulation/sim-type2-clustering-coeff-run.R")
-source("simulation/sim-type2-triangle-run.R")
-source("simulation/sim-type2-twostar-run.R")
-source("simulation/sim-type3-clustering-coeff-run.R")
-source("simulation/sim-type3-triangle-run.R")
+source("./reproducibility/table_2.R")
+source("./reproducibility/table_3.R")
+
+source("./reproducibility/figure_S1.R")
+source("./reproducibility/figure_S2.R")
+source("./reproducibility/figure_S3.R")
+source("./reproducibility/figure_S4.R")
 ```
 
 ## Run real data analysis:
 
 ```r
-source("real_data/hypergraph_testing/real-data-twostar2-test.R")
-source("real_data/hypergraph_testing/real-data-type2-clustering-test.R")
-source("real_data/sparse_graphon_testing/real-data-sparse-graphon-clus-coeff.R")
-source("real_data/sparse_graphon_testing/real-data-sparse-graphon-two-stars.R")
+source("./reproducibility/table_4.R")
+source("./reproducibility/table_S1.R")
+source("./reproducibility/table_S2.R")
 ```
 
 ## Data

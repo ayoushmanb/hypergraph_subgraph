@@ -1,3 +1,6 @@
 .Rproj.user
 .Rhistory
 .DS_Store
+archive_AB/*
+large_files/*
+output/*
