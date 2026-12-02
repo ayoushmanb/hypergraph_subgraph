@@ -110,8 +110,12 @@ mvals <- c(m1, m2, m3, m4)
 bvals <- c(s.m1, s.m2, s.m3, s.m4)
 
 # Full-data Type-II two-star densities
-fulls <- c(JCGS = 0.0139, JASA = 0.0291,
-           EMI = 2.5751, Movie = 0.4451)
+source("./support_functions/summary-stat-supp.R")
+set.seed(1234)
+fulls <- c(JCGS = type2_twostars(hyp_edge_list1, choose(no_hypedge(hyp_edge_list1),2)),
+           JASA = type2_twostars(hyp_edge_list2, choose(no_hypedge(hyp_edge_list2),2)),
+           EMI = type2_twostars(hyp_edge_list3, choose(no_hypedge(hyp_edge_list3),2)),
+           Movie = type2_twostars(hyp_edge_list4, choose(no_hypedge(hyp_edge_list4),2)))
 
 # Normalize subsample counts to obtain two-star densities
 subsamples <- list(
@@ -135,7 +139,7 @@ rows <- lapply(seq_along(datasets), function(i) {
   data.frame(
     dataset = datasets[i],
     estimate = fulls[i],
-    lower = unname(res$ci[["lower"]]),
+    lower = max(0,unname(res$ci[["lower"]])),
     upper = unname(res$ci[["upper"]])
   )
 })

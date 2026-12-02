@@ -50,6 +50,19 @@ unique_collaboration <- function(hyp_set){
   return(number_hyp_incl)
 }
 
+# Mean hyperedge intersection size ==============================================
+
+mean_hyperedge_intersection <- function(hyp_set) {
+  
+  m <- length(hyp_set)
+  if (m < 2L) return(NA_real_)
+  
+  hyp_set <- lapply(hyp_set, function(x) unique(x[!is.na(x)]))
+  
+  d <- as.numeric(table(unlist(hyp_set, use.names = FALSE)))
+  
+  return(sum(choose(d, 2)) / choose(m, 2))
+}
 
 
 # Type 2 two stars =============================================================

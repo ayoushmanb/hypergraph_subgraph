@@ -46,7 +46,14 @@ install.packages(c(
   "pbmcapply",
   "RSpectra",
   "tidyr",
-  "scales"
+  "scales",
+  "Matrix",
+  "parallel",
+  "rvest", 
+  "XML",
+  "xml2",
+  "dplyr",
+  "stringr"
 ))
 ```
 

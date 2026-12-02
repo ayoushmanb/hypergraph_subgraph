@@ -21,6 +21,16 @@ dir.create("./output")
 alpha <- 0.025
 n.core <- 10 # number of cores to use
 
+period_text <- "2015_2020"
+set.seed(1234)
+source("./real_data/period_analysis/hypergraph_testing/real-data-mean-hyperedge-intersection-test_5.R")
+print(ci_table)
+
+period_text <- "2021_2024"
+set.seed(1234)
+source("./real_data/period_analysis/hypergraph_testing/real-data-mean-hyperedge-intersection-test_5.R")
+print(ci_table)
+
 # Column 1 Type 2 Two-stars ====================================================
 
 period_text <- "2015_2020"

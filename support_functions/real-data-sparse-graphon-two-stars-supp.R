@@ -1,23 +1,60 @@
 require(RSpectra)
 require(igraph)
+library(pbmcapply)
+
 #===============================================================================
 # Vertex subsampling
 # b: subsample size (integer)
 # N number of subsamples
-vertex_subsampling <- function(Adj_mat, b,N, my_function,output_size,...) {
+
+vertex_subsampling <- function(Adj_mat, b, N, my_function,
+                               output_size, ..., n.core = 10) {
   
-  boot_out  <-  matrix(NA,nrow=N, ncol=output_size)
+  n_row <- nrow(Adj_mat)
   
-  n_row  <-  nrow(Adj_mat)
+  # Generate subsample indices before parallelization
+  boot_indices_list <- lapply(seq_len(N), function(ii){
+    sample.int(n_row, size = b, replace = FALSE)
+  })
   
-  for(ii in 1: N){
-    print(ii)
-    boot_indices <-  sample(n_row, size = b, replace=FALSE)
-    boot_subgraph  <-  Adj_mat[boot_indices,boot_indices]
-    boot_out[ii,]  <-  my_function(boot_subgraph,...) 
-  }
+  # Parallel subsampling
+  boot_out <- pbmclapply(seq_len(N), function(ii){
+    
+    boot_indices <- boot_indices_list[[ii]]
+    
+    boot_subgraph <- Adj_mat[boot_indices, boot_indices, drop = FALSE]
+    
+    return(my_function(boot_subgraph, ...))
+    
+  }, mc.cores = n.core,
+  mc.style = "ETA",
+  mc.set.seed = TRUE)
+  
+  # Convert the list to a matrix
+  boot_out <- matrix(
+    unlist(boot_out),
+    nrow = N,
+    ncol = output_size,
+    byrow = TRUE
+  )
+  
   return(boot_out)
 }
+
+# vertex_subsampling <- function(Adj_mat, b,N, my_function,output_size,...) {
+#   
+#   boot_out  <-  matrix(NA,nrow=N, ncol=output_size)
+#   
+#   n_row  <-  nrow(Adj_mat)
+#   
+#   for(ii in 1: N){
+#     print(ii)
+#     boot_indices <-  sample(n_row, size = b, replace=FALSE)
+#     boot_subgraph  <-  Adj_mat[boot_indices,boot_indices]
+#     boot_out[ii,]  <-  my_function(boot_subgraph,...) 
+#   }
+#   return(boot_out)
+# }
 
 #===============================================================================
 # Subsampling Function

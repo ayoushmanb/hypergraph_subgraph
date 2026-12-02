@@ -21,6 +21,12 @@ dir.create("./output")
 alpha <- 0.025
 n.core <- 10 # number of cores to use
 
+
+# Mean hyperedge intersection size ============================================
+set.seed(1234)
+source("./real_data/individual_ci/hypergraph_testing/real-data-mean-hyperedge-intersection-test.R")
+print(ci_table, row.names = FALSE, digits = 8)
+
 # Column 1 Type 2 Two-stars ====================================================
 
 set.seed(1234)

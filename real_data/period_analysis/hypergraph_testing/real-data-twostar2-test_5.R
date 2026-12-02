@@ -114,17 +114,28 @@ mvals <- c(m1, m2, m3, m4)
 
 bvals <- c(s.m1, s.m2, s.m3, s.m4)
 
-if (period_text == "2015_2020") {
-  fulls <- c(JCGS = 0.00909613, JASA = 0.036310831, EMI = 1.37038, Movie = 0.68800781)
-} else if (period_text == "2021_2024") {
-  fulls <- c(JCGS = 0.004469454, JASA = 0.05365921, EMI = 2.71800128, Movie = 0.33802998)
-} else {
-  fulls <- c(JCGS = type2_twostars(hyp_edge_list1, choose(no_hypedge(hyp_edge_list1),2)),
-              JASA = type2_twostars(hyp_edge_list2, choose(no_hypedge(hyp_edge_list2),2)),
-              EMI = type2_twostars(hyp_edge_list3, choose(no_hypedge(hyp_edge_list3),2)),
-              Movie = type2_twostars(hyp_edge_list4, choose(no_hypedge(hyp_edge_list4),2)))
-  
-}
+# if (period_text == "2015_2020") {
+#   fulls <- c(JCGS = 0.00909613, JASA = 0.036310831, EMI = 1.37038, Movie = 0.68800781)
+# } else if (period_text == "2021_2024") {
+#   fulls <- c(JCGS = 0.004469454, JASA = 0.05365921, EMI = 2.71800128, Movie = 0.33802998)
+# } else {
+#   fulls <- c(JCGS = type2_twostars(hyp_edge_list1, choose(no_hypedge(hyp_edge_list1),2)),
+#               JASA = type2_twostars(hyp_edge_list2, choose(no_hypedge(hyp_edge_list2),2)),
+#               EMI = type2_twostars(hyp_edge_list3, choose(no_hypedge(hyp_edge_list3),2)),
+#               Movie = type2_twostars(hyp_edge_list4, choose(no_hypedge(hyp_edge_list4),2)))
+#   
+# }
+
+
+# fulls <- c(JCGS = type2_twostars(hyp_edge_list1, choose(no_hypedge(hyp_edge_list1),2)),
+#            JASA = type2_twostars(hyp_edge_list2, choose(no_hypedge(hyp_edge_list2),2)),
+#            EMI = type2_twostars(hyp_edge_list3, choose(no_hypedge(hyp_edge_list3),2)),
+#            Movie = type2_twostars(hyp_edge_list4, choose(no_hypedge(hyp_edge_list4),2)))
+
+fulls <- c(JCGS = mean(sub.tri.ct.mc1 / choose(s.m1, 2)),
+           JASA = mean(sub.tri.ct.mc2 / choose(s.m2, 2)),
+           EMI = mean(sub.tri.ct.mc3 / choose(s.m3, 2)),
+           Movie = mean(sub.tri.ct.mc4 / choose(s.m4, 2)))
 
 
 # Normalize subsample counts to obtain two-star densities =======================
@@ -135,6 +146,7 @@ subsamples <- list(
   sub.tri.ct.mc3 / choose(s.m3, 2),
   sub.tri.ct.mc4 / choose(s.m4, 2)
 )
+
 
 # Individual confidence intervals ===============================================
 
