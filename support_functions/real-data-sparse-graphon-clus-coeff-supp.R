@@ -84,17 +84,54 @@ transitivity_fun_scaled <- function(Adj_mat){
   return(transitivity(graph_gen)/rho) 
 }
 
-# Binary Adjacency Matrix ======================================================
+# # Binary Adjacency Matrix V1 ======================================================
+# binary_adj <- function(hyp_set){
+#   m <- as.numeric(length(hyp_set))
+#   n <- as.numeric(length(unique(unlist(hyp_set))))
+#   n_max <- max(unique(unlist(hyp_set)))
+#   
+#   wt.A <- matrix(0,n_max,n_max)
+#   for (ii in 1:m) {
+#     wt.A[hyp_set[[ii]],hyp_set[[ii]]] <- wt.A[hyp_set[[ii]],hyp_set[[ii]]] + 1
+#   }
+#   diag(wt.A) <- 0
+#   
+#   return(ifelse(wt.A >= 1, 1, 0))
+# }
+
+# Binary Adjacency Matrix V2 ======================================================
+
 binary_adj <- function(hyp_set){
-  m <- as.numeric(length(hyp_set))
-  n <- as.numeric(length(unique(unlist(hyp_set))))
-  n_max <- max(unique(unlist(hyp_set)))
   
-  wt.A <- matrix(0,n_max,n_max)
-  for (ii in 1:m) {
-    wt.A[hyp_set[[ii]],hyp_set[[ii]]] <- wt.A[hyp_set[[ii]],hyp_set[[ii]]] + 1
+  # Remove missing and duplicated vertex IDs within each hyperedge
+  hyp_set <- lapply(hyp_set, function(x){
+    unique(x[!is.na(x)])
+  })
+  
+  # Vertices observed in the supplied hyperedge collection
+  all_vertices <- sort(unique(unlist(hyp_set)))
+  
+  m <- length(hyp_set)
+  n <- length(all_vertices)
+  
+  if(n == 0L){
+    stop("No observed vertices in the hyperedge collection.")
   }
-  diag(wt.A) <- 0
   
-  return(ifelse(wt.A >= 1, 1, 0))
+  # Initialize the binary adjacency matrix
+  bin.A <- matrix(0, nrow = n, ncol = n)
+  
+  # Construct the binary projection
+  for(ii in seq_len(m)){
+    
+    # Relabel observed vertices consecutively from 1 to n
+    idx <- match(hyp_set[[ii]], all_vertices)
+    
+    bin.A[idx, idx] <- 1
+  }
+  
+  # Remove self-loops
+  diag(bin.A) <- 0
+  
+  return(bin.A)
 }
