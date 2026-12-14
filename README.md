@@ -20,7 +20,7 @@ hypergraph_subgraph/
 │ ├── individual_ci/           # Analysis on the data 2015-2024
 │ │   ├── hypergraph_testing/      
 │ │   └── sparse_graphon_testing/  
-│ └── period_analysis/         # Analysis on the data 2015-2020 and 2021-2024
+│ └── period_analysis/         # Analysis on the data 2015-2019 and 2020-2024
 │     ├── hypergraph_testing/      
 │     └── sparse_graphon_testing/  
 │
