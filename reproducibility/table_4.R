@@ -23,7 +23,7 @@ library(parallel)
 
 dir.create("./output", showWarnings = FALSE)
 
-alpha <- 0.05       # Individual 95% CIs
+alpha <- 0.025       # Individual 97.5% CIs
 alpha.pair <- 0.05  # Pairwise 95% Wald CIs (pointwise)
 n.core <- 10
 

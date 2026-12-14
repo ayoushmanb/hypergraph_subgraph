@@ -22,7 +22,7 @@ library(tidyr)
 library(Matrix)
 library(parallel)
 
-alpha <- 0.05      # Table S2 individual CI level
+alpha <- 0.025      # Table S2 individual CI level
 alpha.pair <- 0.05 # Pointwise pairwise Wald CIs
 n.core <- 10
 
