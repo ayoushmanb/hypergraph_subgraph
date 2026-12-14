@@ -43,11 +43,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
@@ -82,11 +82,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
@@ -121,11 +121,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
@@ -161,11 +161,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
@@ -200,11 +200,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
@@ -238,11 +238,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
@@ -277,11 +277,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
@@ -316,11 +316,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
@@ -375,11 +375,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
@@ -414,11 +414,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
@@ -453,11 +453,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
@@ -493,11 +493,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
@@ -532,11 +532,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
@@ -570,11 +570,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
@@ -609,11 +609,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)
@@ -648,11 +648,11 @@ source("./support_functions/sim-type2-twostar-supp.R")
 set.seed(1234)
 type2.twostar.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent, apx_itr, 1)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 type2.twostar.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   return(get.val2(n, m, n.prob, exponent, sub.rep, s.m, apx_itr, apx_itr_sub, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- type2.twostar.sub.ci(type2.twostar.true, type2.twostar.sub,
                                  m, apx_itr, apx_itr_sub, sub.MC.rep, alpha = 0.05)

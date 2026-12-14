@@ -43,11 +43,11 @@ source("./support_functions/sim-colorless-triangles-supp.R")
 set.seed(1234)
 colorless.tri.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent,d)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
                                  m, s.m, sub.MC.rep, alpha = 0.05)
@@ -83,11 +83,11 @@ source("./support_functions/sim-colorless-triangles-supp.R")
 set.seed(1234)
 colorless.tri.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent,d)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
                                  m, s.m, sub.MC.rep, alpha = 0.05)
@@ -123,11 +123,11 @@ source("./support_functions/sim-colorless-triangles-supp.R")
 set.seed(1234)
 colorless.tri.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent,d)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
                                  m, s.m, sub.MC.rep, alpha = 0.05)
@@ -163,11 +163,11 @@ source("./support_functions/sim-colorless-triangles-supp.R")
 set.seed(1234)
 colorless.tri.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent,d)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
                                  m, s.m, sub.MC.rep, alpha = 0.05)
@@ -203,11 +203,11 @@ source("./support_functions/sim-colorless-triangles-supp.R")
 set.seed(1234)
 colorless.tri.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent,d)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
                                  m, s.m, sub.MC.rep, alpha = 0.05)
@@ -243,7 +243,7 @@ source("./support_functions/sim-colorless-triangles-supp.R")
 set.seed(1234)
 colorless.tri.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent,d)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
@@ -323,11 +323,11 @@ source("./support_functions/sim-colorless-triangles-supp.R")
 set.seed(1234)
 colorless.tri.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent,d)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
                                  m, s.m, sub.MC.rep, alpha = 0.05)
@@ -363,11 +363,11 @@ source("./support_functions/sim-colorless-triangles-supp.R")
 set.seed(1234)
 colorless.tri.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent,d)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
                                  m, s.m, sub.MC.rep, alpha = 0.05)
@@ -403,11 +403,11 @@ source("./support_functions/sim-colorless-triangles-supp.R")
 set.seed(1234)
 colorless.tri.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent,d)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
                                  m, s.m, sub.MC.rep, alpha = 0.05)
@@ -443,11 +443,11 @@ source("./support_functions/sim-colorless-triangles-supp.R")
 set.seed(1234)
 colorless.tri.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent,d)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
                                  m, s.m, sub.MC.rep, alpha = 0.05)
@@ -483,11 +483,11 @@ source("./support_functions/sim-colorless-triangles-supp.R")
 set.seed(1234)
 colorless.tri.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent,d)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
                                  m, s.m, sub.MC.rep, alpha = 0.05)
@@ -523,11 +523,11 @@ source("./support_functions/sim-colorless-triangles-supp.R")
 set.seed(1234)
 colorless.tri.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent,d)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
                                  m, s.m, sub.MC.rep, alpha = 0.05)
@@ -563,11 +563,11 @@ source("./support_functions/sim-colorless-triangles-supp.R")
 set.seed(1234)
 colorless.tri.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent,d)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
                                  m, s.m, sub.MC.rep, alpha = 0.05)
@@ -603,11 +603,11 @@ source("./support_functions/sim-colorless-triangles-supp.R")
 set.seed(1234)
 colorless.tri.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent,d)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
                                  m, s.m, sub.MC.rep, alpha = 0.05)
@@ -643,11 +643,11 @@ source("./support_functions/sim-colorless-triangles-supp.R")
 set.seed(1234)
 colorless.tri.true <- unlist(pbmclapply(1:MC.rep, function(rep){
   get.val1(n,m,n.prob,exponent,d)
-}, mc.cores =  n.core, mc.set.seed = F, mc.style = "ETA"))
+}, mc.cores =  n.core, mc.set.seed = T, mc.style = "ETA"))
 
 colorless.tri.sub <- pbmclapply(1:sub.MC.rep, function(sub_rep){
   (get.val2(n, m, n.prob,exponent, sub.rep, s.m, d))
-}, mc.cores = n.core, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.core, mc.set.seed = T, mc.style = "ETA")
 
 coverage <- colorless.tri.sub.ci(colorless.tri.true, colorless.tri.sub,
                                  m, s.m, sub.MC.rep, alpha = 0.05)
