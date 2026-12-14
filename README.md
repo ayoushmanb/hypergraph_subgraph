@@ -80,7 +80,7 @@ Multicore execution is supported on Linux and macOS. Windows users should set th
 
 The default number of cores is 10. Users may adjust this parameter depending on their available computational resources.
 
-Some simulations and real-data analyses are computationally intensive.
+Some simulations are computationally intensive.
 
 ## Run simulations
 

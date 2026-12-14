@@ -50,20 +50,6 @@ unique_collaboration <- function(hyp_set){
   return(number_hyp_incl)
 }
 
-# Mean hyperedge intersection size ==============================================
-
-mean_hyperedge_intersection <- function(hyp_set) {
-  
-  m <- length(hyp_set)
-  if (m < 2L) return(NA_real_)
-  
-  hyp_set <- lapply(hyp_set, function(x) unique(x[!is.na(x)]))
-  
-  d <- as.numeric(table(unlist(hyp_set, use.names = FALSE)))
-  
-  return(sum(choose(d, 2)) / choose(m, 2))
-}
-
 
 # Type 2 two stars =============================================================
 
@@ -170,4 +156,83 @@ bin_clustering_coefficient_scaled <- function(hyp_set){
   rho <- sum(Adj_mat)/(n_v*(n_v-1))
     # transitivity/sparsity
   return(transitivity(graph_gen)/rho) 
+}
+
+
+# Fast complete Type 2 statistics ==============================================
+
+hypergraph_incidence_complete <- function(hyp_set) {
+  hyp_set <- lapply(hyp_set, unique)
+  vertices <- unique(unlist(hyp_set, use.names = FALSE))
+  sizes <- as.numeric(lengths(hyp_set))
+  H <- Matrix::sparseMatrix(
+    i = match(unlist(hyp_set, use.names = FALSE), vertices),
+    j = rep(seq_along(hyp_set), lengths(hyp_set)),
+    x = rep(1, sum(sizes)),
+    dims = c(length(vertices), length(hyp_set))
+  )
+  list(H = H, sizes = sizes)
+}
+
+# Pair kernel for hyperedges of sizes a,b and intersection size c:
+# D = c*(a-1)*(b-1) - c*(c-1)
+# N = c*(c-1)*(a+b-4)
+# The exact denominator and numerator are sums over unordered pairs.
+# W, when supplied, is the unmodified weighted vertex projection H H^T.
+type2_totals_complete <- function(H, sizes, W = NULL, block_size = 512L) {
+  m <- ncol(H)
+  n <- nrow(H)
+  if (m < 2L || n == 0L) return(c(num = 0, denom = 0))
+  # T1 = sum over vertices of cross-products of incident edge-size weights.
+  w <- sizes - 1
+  T1 <- (sum(as.numeric(H %*% w)^2) - sum(sizes * w^2)) / 2
+
+  T2 <- 0
+  num <- 0
+  # Use the smaller Gram dimension. Work in column blocks to bound
+  # temporary memory if the hyperedge projection is used.
+  if (m <= n) {
+    for (start in seq.int(1L, m, by = block_size)) {
+      ids <- seq.int(start, min(m, start + block_size - 1L))
+      C <- Matrix::crossprod(H, H[, ids, drop = FALSE])
+      s <- summary(methods::as(C, "generalMatrix"))
+      keep <- s$i < ids[s$j] & s$x >= 2
+      i <- s$i[keep]
+      j <- ids[s$j[keep]]
+      z <- s$x[keep] * (s$x[keep] - 1)
+      T2 <- T2 + sum(z)
+      num <- num + sum(z * (sizes[i] + sizes[j] - 4))
+    }
+  } else {
+    # For unordered vertex pairs {u,v}, let W_uv be the number of
+    # incident hyperedges containing both vertices and B_uv the sum
+    # of (edge size - 2) over those hyperedges.
+    # T2 = 2*sum_{u<v} choose(W_uv,2)
+    # N  = 2*sum_{u<v} (W_uv-1)*B_uv.
+    if (is.null(W)) W <- Matrix::tcrossprod(H)
+    B <- Matrix::tcrossprod(H %*% Matrix::Diagonal(x = sizes - 2), H)
+    s <- summary(Matrix::triu(W, k = 1L))
+    keep <- s$x >= 2
+    if (any(keep)) {
+      i <- s$i[keep]
+      j <- s$j[keep]
+      z <- s$x[keep]
+      T2 <- sum(z * (z - 1))
+      num <- 2 * sum((z - 1) * as.numeric(B[cbind(i, j)]))
+    }
+  }
+  c(num = num, denom = T1 - T2)
+}
+
+type2_twostars_complete <- function(hyp_set) {
+  inc <- hypergraph_incidence_complete(hyp_set)
+  if (ncol(inc$H) < 2L) return(NaN)
+  totals <- type2_totals_complete(inc$H, inc$sizes)
+  unname(totals['denom'] / choose(ncol(inc$H), 2))
+}
+
+type2_clustering_coefficient_complete <- function(hyp_set) {
+  inc <- hypergraph_incidence_complete(hyp_set)
+  totals <- type2_totals_complete(inc$H, inc$sizes)
+  unname(totals['num'] / totals['denom'])
 }
