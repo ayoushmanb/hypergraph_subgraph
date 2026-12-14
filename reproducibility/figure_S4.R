@@ -36,7 +36,7 @@ n.cores <- 10 # number of cores to use
 set.seed(1234)
 type_3_values <- pbmclapply(1:MC.rep, function(mc_rep){
   return(get.val1(n,m, n.prob, exponent,apx_itr,d_values))
-}, mc.cores = n.cores, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.cores, mc.set.seed = T, mc.style = "ETA")
 
 type_3_values_mat <- matrix(unlist(type_3_values), byrow = T, nrow = MC.rep)/apx_itr
 type_3_values_mat <- sqrt(m)*(type_3_values_mat- mean(type_3_values_mat[,1]))/
@@ -74,7 +74,7 @@ n.cores <- 10 # number of cores to use
 set.seed(1234)
 type_3_values <- pbmclapply(1:MC.rep, function(mc_rep){
   return(get.val1(n,m, n.prob, exponent,apx_itr,d_values))
-}, mc.cores = n.cores, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.cores, mc.set.seed = T, mc.style = "ETA")
 
 type_3_values_mat <- matrix(unlist(type_3_values), byrow = T, nrow = MC.rep)/apx_itr
 type_3_values_mat <- sqrt(m)*(type_3_values_mat- mean(type_3_values_mat[,1]))/
@@ -112,7 +112,7 @@ n.cores <- 10 # number of cores to use
 set.seed(1234)
 type_3_values <- pbmclapply(1:MC.rep, function(mc_rep){
   return(get.val1(n,m, n.prob, exponent,apx_itr,d_values))
-}, mc.cores = n.cores, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.cores, mc.set.seed = T, mc.style = "ETA")
 
 type_3_values_mat <- matrix(unlist(type_3_values), byrow = T, nrow = MC.rep)/apx_itr
 type_3_values_mat <- sqrt(m)*(type_3_values_mat- mean(type_3_values_mat[,1]))/
@@ -150,7 +150,7 @@ n.cores <- 10 # number of cores to use
 set.seed(1234)
 type_3_values <- pbmclapply(1:MC.rep, function(mc_rep){
   return(get.val1(n,m, n.prob, exponent,apx_itr,d_values))
-}, mc.cores = n.cores, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.cores, mc.set.seed = T, mc.style = "ETA")
 
 type_3_values_mat <- matrix(unlist(type_3_values), byrow = T, nrow = MC.rep)/apx_itr
 type_3_values_mat <- sqrt(m)*(type_3_values_mat- mean(type_3_values_mat[,1]))/

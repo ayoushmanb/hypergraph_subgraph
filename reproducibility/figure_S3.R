@@ -36,7 +36,7 @@ n.cores <- 10 # number of cores to use
 set.seed(1234)
 type_2_two_stars_values <- pbmclapply(1:MC.rep, function(mc_rep){
   return(get.val1(n,m, n.prob,exponent, apx_itr,d_values))
-}, mc.cores = n.cores, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.cores, mc.set.seed = T, mc.style = "ETA")
 
 type_2_two_stars_values_mat <- matrix(unlist(type_2_two_stars_values),
                                       byrow = T, nrow = MC.rep)/apx_itr
@@ -76,7 +76,7 @@ n.cores <- 10 # number of cores to use
 set.seed(1234)
 type_2_two_stars_values <- pbmclapply(1:MC.rep, function(mc_rep){
   return(get.val1(n,m, n.prob,exponent, apx_itr,d_values))
-}, mc.cores = n.cores, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.cores, mc.set.seed = T, mc.style = "ETA")
 
 type_2_two_stars_values_mat <- matrix(unlist(type_2_two_stars_values),
                                       byrow = T, nrow = MC.rep)/apx_itr
@@ -115,7 +115,7 @@ n.cores <- 10 # number of cores to use
 set.seed(1234)
 type_2_two_stars_values <- pbmclapply(1:MC.rep, function(mc_rep){
   return(get.val1(n,m, n.prob,exponent, apx_itr,d_values))
-}, mc.cores = n.cores, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.cores, mc.set.seed = T, mc.style = "ETA")
 
 type_2_two_stars_values_mat <- matrix(unlist(type_2_two_stars_values),
                                       byrow = T, nrow = MC.rep)/apx_itr
@@ -154,7 +154,7 @@ n.cores <- 10 # number of cores to use
 set.seed(1234)
 type_2_two_stars_values <- pbmclapply(1:MC.rep, function(mc_rep){
   return(get.val1(n,m, n.prob,exponent, apx_itr,d_values))
-}, mc.cores = n.cores, mc.set.seed = F, mc.style = "ETA")
+}, mc.cores = n.cores, mc.set.seed = T, mc.style = "ETA")
 
 type_2_two_stars_values_mat <- matrix(unlist(type_2_two_stars_values),
                                       byrow = T, nrow = MC.rep)/apx_itr
