@@ -40,22 +40,44 @@ The code is written in **R** and requires the following packages:
 
 ``` r
 install.packages(c(
-  "igraph",
-  "rje",
-  "ggplot2",
-  "pbmcapply",
-  "RSpectra",
-  "tidyr",
-  "scales",
-  "Matrix",
-  "parallel",
-  "rvest", 
-  "XML",
-  "xml2",
-  "dplyr",
-  "stringr"
+  "igraph", "rje", "ggplot2", "pbmcapply", "RSpectra", "tidyr", "scales", "Matrix", "parallel", "rvest",  "XML", "xml2", "dplyr", "stringr"
 ))
 ```
+
+### Computational Environment
+
+The simulation studies and real-data analyses were conducted in the following computational environments.
+
+#### Simulation Studies
+
+- R version: 4.5.1
+- Operating system: Linux
+- Processor: Intel Xeon Gold 6242 (2.80 GHz)
+- Logical CPUs: 32
+- RAM: 376 GiB
+
+#### Real-Data Analyses
+
+- R version: 4.6.0 (2026-04-24)
+- Operating system: macOS 27.2.1
+- Platform: aarch64-apple-darwin23 (Apple Silicon)
+- BLAS: Apple Accelerate framework
+- LAPACK version: 3.12.1
+
+The following R package versions were used for the real-data analyses:
+
+| Package     | Version |
+|:------------|:--------|
+| `igraph`    | 2.3.1   |
+| `rje`       | 1.12.1  |
+| `ggplot2`   | 4.0.3   |
+| `pbmcapply` | 1.5.1   |
+| `RSpectra`  | 0.16-2  |
+| `tidyr`     | 1.3.2   |
+| `Matrix`    | 1.7-5   |
+| `parallel`  | 4.6.0   |
+| `scales`    | 1.4.0   |
+| `dplyr`     | 1.2.1   |
 
 ## Reproducing the Results
 
@@ -111,7 +133,8 @@ Running the reproducibility scripts will automatically create an `output/` direc
 Users do not need to create these directories manually. The empirical coverage probabilities for Tables 2 and 3 will also be printed in the R console.
 
 Example:
-```
+
+```         
 output/
 ├── simulation/
 ├── real_data/
@@ -123,6 +146,7 @@ output/
     └── overlap_ci_results_upper/
         └── table_S2_pairwise_upper_bound_CIs.csv
 ```
+
 ## Data
 
 The real_data/data_collection/ folder contains preprocessed .RData files for:
