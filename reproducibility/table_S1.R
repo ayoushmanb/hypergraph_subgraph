@@ -65,8 +65,8 @@ n4 <- length(unique(unlist(hyp_edge_list4)))
 set.seed(1234)
 
 jasa_stats <- c(
-  type2_clustering_coefficient(hyp_edge_list1, choose(m1, 2)),
-  type2_twostars(hyp_edge_list1, choose(m1, 2)),
+  type2_clustering_coefficient_complete(hyp_edge_list1),
+  type2_twostars_complete(hyp_edge_list1),
   bin_clustering_coefficient_scaled(hyp_edge_list1),
   bin_twostars_scaled(hyp_edge_list1)
 )
@@ -76,8 +76,8 @@ jasa_stats <- c(
 set.seed(1234)
 
 jcgs_stats <- c(
-  type2_clustering_coefficient(hyp_edge_list2, choose(m2, 2)),
-  type2_twostars(hyp_edge_list2, choose(m2, 2)),
+  type2_clustering_coefficient_complete(hyp_edge_list2),
+  type2_twostars_complete(hyp_edge_list2),
   bin_clustering_coefficient_scaled(hyp_edge_list2),
   bin_twostars_scaled(hyp_edge_list2)
 )
@@ -87,8 +87,8 @@ jcgs_stats <- c(
 set.seed(1234)
 
 emi_stats <- c(
-  type2_clustering_coefficient(hyp_edge_list3, choose(m3, 2)),
-  type2_twostars(hyp_edge_list3, choose(m3, 2)),
+  type2_clustering_coefficient_complete(hyp_edge_list3),
+  type2_twostars_complete(hyp_edge_list3),
   bin_clustering_coefficient_scaled(hyp_edge_list3),
   bin_twostars_scaled(hyp_edge_list3)
 )
@@ -98,8 +98,8 @@ emi_stats <- c(
 set.seed(1234)
 
 movie_stats <- c(
-  type2_clustering_coefficient(hyp_edge_list4, choose(m4, 2)),
-  type2_twostars(hyp_edge_list4, choose(m4, 2)),
+  type2_clustering_coefficient_complete(hyp_edge_list4),
+  type2_twostars_complete(hyp_edge_list4),
   bin_clustering_coefficient_scaled(hyp_edge_list4),
   bin_twostars_scaled(hyp_edge_list4)
 )
