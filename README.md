@@ -110,6 +110,19 @@ Running the reproducibility scripts will automatically create an `output/` direc
 
 Users do not need to create these directories manually. The empirical coverage probabilities for Tables 2 and 3 will also be printed in the R console.
 
+Example:
+```
+output/
+├── simulation/
+├── real_data/
+│   └── overlap_ci_results_upper/
+│       └── table_4_pairwise_upper_bound_CIs.csv
+├── real_data_train/
+│   └── real_data_train_summary.csv
+└── real_data_period/
+    └── overlap_ci_results_upper/
+        └── table_S2_pairwise_upper_bound_CIs.csv
+```
 ## Data
 
 The real_data/data_collection/ folder contains preprocessed .RData files for:
